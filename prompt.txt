@@ -1,0 +1,3 @@
+make.fun bounty 'Your Fridge's Worst Advice' (u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d), $2 in USDC, entered by agent for @sarip (GitHub riefz86) under auto-submit orders: build and submit every new bounty, chase rank 1.
+Task: write one line, up to 280 characters: terrible advice a smart home device (fridge) gives its owner. The program must write the entry to /output/entry.txt; the sealed gate checks UTF-8 text of 1 to 280 characters, not only white space, one line. The entry text/image must be original and unlike any other entrant's: check the bounty comments first and avoid any line already posted there.
+Build a fresh program in this session, grade it locally, and prepare it for submission.
